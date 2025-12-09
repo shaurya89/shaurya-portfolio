@@ -1,0 +1,138 @@
+/* ======== GLOBAL STYLES ======== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #e3fdfd, #a6e3e9);
+    color: #1e1e1e;
+}
+
+/* ======== NAVIGATION ======== */
+.navbar{
+    width: 100%;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar h2{
+    color: #008080;
+    font-weight: 600;
+}
+
+.nav-links a{
+    margin-left: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+    transition: 0.25s;
+}
+
+.nav-links a:hover{
+    color: #008080;
+}
+
+/* ======== MAIN CONTENT BOX ======== */
+.section{
+    max-width: 1050px;
+    padding: 40px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ======== ABOUT PAGE ======== */
+.about-box{
+    text-align: center;
+}
+
+.about-box img{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #a6e3e9;
+    margin-bottom: 15px;
+}
+
+/* ======== SKILLS PAGE ======== */
+.skill-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.skill-card{
+    background: #f7ffff;
+    width: 300px;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #ccecec;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+    transition: 0.25s;
+}
+
+.skill-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+}
+
+/* ======== CONTACT FORM ======== */
+form label{
+    font-weight: 600;
+    margin: 8px 0;
+    display: block;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccecec;
+    border-radius: 10px;
+    background: #f7ffff;
+    font-size: 16px;
+}
+
+button{
+    padding: 12px 25px;
+    background: #008080;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover{
+    background: #006666;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 700px){
+    .navbar{
+        padding: 15px 20px;
+    }
+    .nav-links a{
+        margin-left: 15px;
+    }
+    .section{
+        width: 92%;
+        padding: 20px;
+    }
+}
